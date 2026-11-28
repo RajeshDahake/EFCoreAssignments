@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+
+# Copilot
+CopilotIndices/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
