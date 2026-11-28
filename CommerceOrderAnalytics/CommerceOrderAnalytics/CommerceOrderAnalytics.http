@@ -1,0 +1,6 @@
+@CommerceOrderAnalytics_HostAddress = http://localhost:5258
+
+GET {{CommerceOrderAnalytics_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
