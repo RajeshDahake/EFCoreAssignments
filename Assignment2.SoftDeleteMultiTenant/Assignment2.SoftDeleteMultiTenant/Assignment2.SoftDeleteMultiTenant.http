@@ -1,0 +1,6 @@
+@Assignment2.SoftDeleteMultiTenant_HostAddress = http://localhost:5277
+
+GET {{Assignment2.SoftDeleteMultiTenant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
