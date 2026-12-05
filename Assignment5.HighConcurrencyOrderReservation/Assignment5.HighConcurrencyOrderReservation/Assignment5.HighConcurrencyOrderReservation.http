@@ -1,0 +1,6 @@
+@Assignment5.HighConcurrencyOrderReservation_HostAddress = http://localhost:5258
+
+GET {{Assignment5.HighConcurrencyOrderReservation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

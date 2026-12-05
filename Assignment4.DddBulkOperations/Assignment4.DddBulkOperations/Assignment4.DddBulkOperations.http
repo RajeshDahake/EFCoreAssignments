@@ -1,0 +1,6 @@
+@Assignment4.DddBulkOperations_HostAddress = http://localhost:5089
+
+GET {{Assignment4.DddBulkOperations_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
