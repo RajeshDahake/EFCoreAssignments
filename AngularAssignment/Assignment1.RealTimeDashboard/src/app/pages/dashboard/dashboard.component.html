@@ -1,0 +1,75 @@
+<div class="dashboard-container">
+
+  <div class="header">
+
+    <div class="logo-section">
+      <img
+        src="https://angular.dev/assets/images/press-kit/angular_icon_gradient.gif"
+        alt="Angular Logo"
+        class="logo">
+
+      <h1>Real Time Product Dashboard</h1>
+    </div>
+
+    <input
+      type="text"
+      placeholder="Search products..."
+      (input)="onSearch($event)"
+      class="search-box" />
+
+  </div>
+
+  <div class="summary-cards">
+
+    <div class="card">
+      <h3>Total Products</h3>
+      <p>{{ totalProducts() }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Total Revenue</h3>
+      <p>₹{{ totalRevenue() }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Low Stock Items</h3>
+      <p>{{ lowStockItems() }}</p>
+    </div>
+
+  </div>
+
+  <div class="product-section">
+
+    <h2>Products</h2>
+
+    <div class="product-grid">
+
+      @if(products$ | async; as products){
+
+        @for(product of products; track product.id){
+
+          <div class="product-card">
+
+            <h3>{{ product.name }}</h3>
+
+            <p>
+              Category:
+              {{ product.category }}
+            </p>
+
+            <p>
+              Price:
+              ₹{{ product.price }}
+            </p>
+
+          </div>
+
+        }
+
+      }
+
+    </div>
+
+  </div>
+
+</div>
