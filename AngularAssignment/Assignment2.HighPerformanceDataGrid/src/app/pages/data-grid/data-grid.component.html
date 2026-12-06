@@ -1,0 +1,69 @@
+<div class="page-container">
+
+  <h2>
+    High Performance Data Grid
+  </h2>
+
+  <div class="toolbar">
+
+    <button
+      (click)="sortByName()">
+
+      Sort By Name
+
+    </button>
+
+  </div>
+
+  <div class="viewport">
+
+    @for (
+      employee of employees();
+      track employee.id
+    ) {
+
+      <div class="row">
+
+        <input
+          type="checkbox"
+          [checked]="employee.isSelected"
+          (change)="toggleSelection(employee)"
+        />
+
+        <span>
+          {{ employee.name }}
+        </span>
+
+        <input
+          [value]="employee.salary"
+          (change)="updateSalary(
+            employee,
+            $event
+          )"
+        />
+
+      </div>
+
+    }
+
+  </div>
+
+  <div class="pagination">
+
+    <button
+      (click)="previousPage()">
+
+      Previous
+
+    </button>
+
+    <button
+      (click)="nextPage()">
+
+      Next
+
+    </button>
+
+  </div>
+
+</div>
